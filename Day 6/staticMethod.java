@@ -6,7 +6,7 @@ class staticMethod {
 
     public static void main(String[] args) {
 
-        int result = Calculator.add(10, 20);
+        int result = staticMethod.add(10, 20);
 
         System.out.println("Sum = " + result);
     }
